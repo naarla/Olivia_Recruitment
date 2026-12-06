@@ -1,0 +1,969 @@
+{
+  "id": "senior-ux-enterprise",
+  "version": "1.0.0",
+  "title": "Senior UX Designer — Enterprise Products",
+  "discipline": "User experience design",
+  "titleTerms": [
+    "ux designer",
+    "product designer",
+    "interaction designer",
+    "experience designer",
+    "ui/ux designer",
+    "ux/ui designer",
+    "service designer",
+    "design lead",
+    "lead designer"
+  ],
+  "categories": [
+    {
+      "id": "interaction",
+      "name": "Interaction design",
+      "color": "#34688F"
+    },
+    {
+      "id": "systems",
+      "name": "Design systems",
+      "color": "#478052"
+    },
+    {
+      "id": "research",
+      "name": "Research",
+      "color": "#8260AB"
+    },
+    {
+      "id": "visual",
+      "name": "Visual design",
+      "color": "#168E96"
+    },
+    {
+      "id": "service",
+      "name": "Service design",
+      "color": "#6868B0"
+    },
+    {
+      "id": "engineering",
+      "name": "Engineering collaboration",
+      "color": "#C16B3C"
+    }
+  ],
+  "position": {
+    "context": "A senior designer shapes complex software that professionals use every day to get their work done: case handling, approvals, configuration, data review. Users are experts, workflows are long and rule-bound, and the product must stay consistent across many teams.",
+    "responsibilities": [
+      "Understand how work moves through steps, roles and systems, and redesign it",
+      "Structure dense information so expert users can find and act on it",
+      "Design interaction patterns that behave the same way across products",
+      "Contribute to and use a shared design system, including accessibility standards",
+      "Plan and run research and usability testing, and act on the findings",
+      "Work closely with front-end engineers from specification to release"
+    ],
+    "experienceTypes": [
+      {
+        "name": "Enterprise or B2B software",
+        "description": "Internal tools, back-office systems, professional platforms, ERP or CRM products."
+      },
+      {
+        "name": "Complex, rule-bound workflows",
+        "description": "Multi-step processes with roles, hand-offs, exceptions and approvals."
+      },
+      {
+        "name": "Design system work",
+        "description": "Building, extending or governing shared components, tokens and guidelines."
+      },
+      {
+        "name": "Evidence-led design",
+        "description": "Research and testing that changed a design decision."
+      },
+      {
+        "name": "Delivery with engineering",
+        "description": "Specifications, hand-off and design QA through to release."
+      }
+    ]
+  },
+  "competencies": [
+    {
+      "id": "ux.enterprise-workflows",
+      "name": "Enterprise workflows",
+      "short": "Workflows",
+      "category": "interaction",
+      "color": "#34688F",
+      "definition": "Designing how multi-step professional work moves through tasks, roles, rules and systems in business software.",
+      "oneLiner": "How a piece of work moves through steps, people and systems — and how the designer made that movement simpler.",
+      "related": [
+        "ux.information-architecture",
+        "ux.interaction-design",
+        "ux.service-design"
+      ],
+      "synonyms": [
+        "enterprise workflow",
+        "complex workflow",
+        "business process",
+        "task flow",
+        "case management",
+        "case handling",
+        "back-office",
+        "back office",
+        "internal tool",
+        "operational tool",
+        "workflow design",
+        "process redesign",
+        "approval flow",
+        "approval workflow",
+        "claims handling",
+        "line-of-business",
+        "enterprise software",
+        "enterprise application",
+        "enterprise platform",
+        "B2B platform",
+        "B2B software",
+        "ERP",
+        "CRM system",
+        "expert users",
+        "power users"
+      ],
+      "ambiguousTerms": [
+        {
+          "term": "workflow",
+          "reason": "“Workflow” alone can refer to the designer's own way of working rather than users' work."
+        },
+        {
+          "term": "process",
+          "reason": "“Process” alone may describe a design process rather than a business process."
+        },
+        {
+          "term": "B2B",
+          "reason": "“B2B” names a market, not necessarily workflow design."
+        }
+      ],
+      "phrasePatterns": [
+        "redesign(ed|ing)? (the )?[a-z -]{0,30}(process|workflow|flow)",
+        "map(ped|ping)? (the )?(current|existing|as-is|end-to-end)? ?[a-z -]{0,20}(process|workflow)",
+        "reduc(ed|ing) (the )?(number of )?(steps|clicks|hand-?offs)"
+      ],
+      "activities": [
+        "Mapping current processes and hand-offs",
+        "Redesigning multi-step task flows",
+        "Designing exception and approval paths",
+        "Simplifying data entry for expert users"
+      ],
+      "deliverables": [
+        "process map",
+        "task flow",
+        "workflow diagram",
+        "swimlane diagram",
+        "flow diagram",
+        "case-handling screens",
+        "approval flow"
+      ],
+      "outcomeExamples": [
+        "Reduced case handling time from 14 to 9 minutes",
+        "Cut the number of steps in invoice approval from 11 to 6"
+      ],
+      "cvEvidence": [
+        {
+          "type": "mentioned",
+          "text": "Experience with enterprise software and complex workflows."
+        },
+        {
+          "type": "activity",
+          "text": "Mapped the claims handling process across four teams and redesigned the hand-offs."
+        },
+        {
+          "type": "deliverable",
+          "text": "Produced end-to-end task flows and case-handling screens for the new back-office tool."
+        },
+        {
+          "type": "outcome",
+          "text": "The redesigned approval workflow reduced average processing time by 30%."
+        }
+      ],
+      "visual": "flow"
+    },
+    {
+      "id": "ux.information-architecture",
+      "name": "Information architecture",
+      "short": "Info architecture",
+      "category": "interaction",
+      "color": "#34688F",
+      "definition": "Organising, grouping and labelling content and functions so people can find and understand them.",
+      "oneLiner": "How content and functions are grouped, named and connected so people can find them.",
+      "related": [
+        "ux.enterprise-workflows",
+        "ux.interaction-design",
+        "ux.usability-testing"
+      ],
+      "synonyms": [
+        "information architecture",
+        "site map",
+        "sitemap",
+        "taxonomy",
+        "card sort",
+        "card sorting",
+        "tree test",
+        "tree testing",
+        "content structure",
+        "navigation structure",
+        "navigation model",
+        "menu structure",
+        "labelling system",
+        "content model"
+      ],
+      "ambiguousTerms": [
+        {
+          "term": "navigation",
+          "reason": "“Navigation” may refer to a single menu component rather than structural information architecture."
+        },
+        {
+          "term": "IA",
+          "reason": "The abbreviation “IA” is ambiguous without surrounding context."
+        }
+      ],
+      "phrasePatterns": [
+        "restructur(ed|ing) (the )?[a-z -]{0,20}(navigation|content|menu|portal)",
+        "(grouped|organi[sz]ed) [a-z -]{0,30}(content|functions|features|pages)"
+      ],
+      "activities": [
+        "Running card sorts and tree tests",
+        "Restructuring navigation",
+        "Defining taxonomies and labels"
+      ],
+      "deliverables": [
+        "sitemap",
+        "site map",
+        "navigation model",
+        "taxonomy",
+        "content model"
+      ],
+      "outcomeExamples": [
+        "Findability in tree tests rose from 54% to 81%"
+      ],
+      "cvEvidence": [
+        {
+          "type": "mentioned",
+          "text": "Skills: information architecture, wireframing."
+        },
+        {
+          "type": "activity",
+          "text": "Ran card sorting with 24 case workers to restructure the portal navigation."
+        },
+        {
+          "type": "deliverable",
+          "text": "Delivered a new navigation model and taxonomy for 300 policy documents."
+        },
+        {
+          "type": "outcome",
+          "text": "Tree test success increased from 54% to 81% after the restructure."
+        }
+      ],
+      "visual": "tree"
+    },
+    {
+      "id": "ux.interaction-design",
+      "name": "Interaction design",
+      "short": "Interaction",
+      "category": "interaction",
+      "color": "#34688F",
+      "definition": "Defining how an interface behaves in response to people: flows, states, patterns, forms, tables and feedback.",
+      "oneLiner": "How the interface responds — flows, states and patterns that behave the same way every time.",
+      "related": [
+        "ux.prototyping",
+        "ux.design-systems",
+        "ux.enterprise-workflows"
+      ],
+      "synonyms": [
+        "interaction design",
+        "interaction designer",
+        "user flow",
+        "screen flow",
+        "interaction pattern",
+        "UI pattern",
+        "data table",
+        "complex form",
+        "form design",
+        "micro-interaction",
+        "interface design",
+        "state design",
+        "error states",
+        "data-heavy"
+      ],
+      "ambiguousTerms": [
+        {
+          "term": "UX",
+          "reason": "“UX” on its own is a field label, not a described interaction design activity."
+        },
+        {
+          "term": "dashboard",
+          "reason": "“Dashboard” may describe visual reporting rather than interaction design."
+        }
+      ],
+      "phrasePatterns": [
+        "design(ed|ing)? (the )?[a-z -]{0,25}(interaction|interactions|states|filters|forms|tables|flows)"
+      ],
+      "activities": [
+        "Designing data tables, filters and forms",
+        "Defining interaction states and errors",
+        "Specifying user flows"
+      ],
+      "deliverables": [
+        "interaction specification",
+        "interaction spec",
+        "user flows",
+        "annotated designs",
+        "pattern definition",
+        "state diagram"
+      ],
+      "outcomeExamples": [
+        "Form error rate fell by 40% after the redesign"
+      ],
+      "cvEvidence": [
+        {
+          "type": "mentioned",
+          "text": "Strong interaction design skills."
+        },
+        {
+          "type": "activity",
+          "text": "Designed filtering, bulk actions and inline editing for data-heavy tables."
+        },
+        {
+          "type": "deliverable",
+          "text": "Wrote interaction specifications for 40 screens, including error and empty states."
+        },
+        {
+          "type": "outcome",
+          "text": "Form completion errors dropped by 40% after the new interaction patterns shipped."
+        }
+      ],
+      "visual": "pattern"
+    },
+    {
+      "id": "ux.design-systems",
+      "name": "Design systems",
+      "short": "Design systems",
+      "category": "systems",
+      "color": "#478052",
+      "definition": "Establishing reusable visual and interaction standards — components, tokens and guidelines — shared across products and teams.",
+      "oneLiner": "Reusable components, tokens and rules, designed once and used by many teams.",
+      "related": [
+        "ux.accessibility",
+        "ux.frontend-collaboration",
+        "ux.visual-design",
+        "ux.interaction-design"
+      ],
+      "synonyms": [
+        "design system",
+        "component library",
+        "UI kit",
+        "pattern library",
+        "design tokens",
+        "atomic design",
+        "reusable components",
+        "Storybook",
+        "component documentation"
+      ],
+      "ambiguousTerms": [
+        {
+          "term": "components",
+          "reason": "“Components” alone may refer to code or screens rather than a design system."
+        },
+        {
+          "term": "style guide",
+          "reason": "A style guide may be a brand document rather than a system of components."
+        }
+      ],
+      "phrasePatterns": [
+        "(contribut(ed|ing)|extend(ed|ing)|maintain(ed|ing)|govern(ed|ing)) [a-z -]{0,25}(system|library|components)"
+      ],
+      "activities": [
+        "Designing and documenting components",
+        "Defining design tokens",
+        "Governing contributions from product teams"
+      ],
+      "deliverables": [
+        "component library",
+        "token set",
+        "design tokens",
+        "usage guidelines",
+        "documentation site",
+        "UI kit",
+        "pattern library"
+      ],
+      "outcomeExamples": [
+        "Adopted by 12 product teams",
+        "Reduced design-to-build time for new screens by 35%"
+      ],
+      "cvEvidence": [
+        {
+          "type": "mentioned",
+          "text": "Familiar with design systems."
+        },
+        {
+          "type": "activity",
+          "text": "Contributed table and form components to the company design system."
+        },
+        {
+          "type": "deliverable",
+          "text": "Built a Figma component library with 120 components and a token set for three brands."
+        },
+        {
+          "type": "outcome",
+          "text": "The design system was adopted by 12 product teams within a year."
+        }
+      ],
+      "visual": "system"
+    },
+    {
+      "id": "ux.accessibility",
+      "name": "Accessibility",
+      "short": "Accessibility",
+      "category": "systems",
+      "color": "#478052",
+      "definition": "Making products usable for people with disabilities, against recognised standards such as WCAG.",
+      "oneLiner": "Readable, reachable and announced correctly — usable without sight, a mouse or perfect hearing.",
+      "related": [
+        "ux.design-systems",
+        "ux.visual-design",
+        "ux.frontend-collaboration"
+      ],
+      "synonyms": [
+        "accessibility",
+        "a11y",
+        "WCAG",
+        "screen reader",
+        "inclusive design",
+        "keyboard navigation",
+        "colour contrast",
+        "color contrast",
+        "ARIA",
+        "EN 301 549",
+        "Section 508",
+        "VPAT"
+      ],
+      "ambiguousTerms": [
+        {
+          "term": "accessible",
+          "reason": "“Accessible” is often used in its everyday sense (easy to reach or understand)."
+        }
+      ],
+      "phrasePatterns": [
+        "audit(ed|ing)? [a-z -]{0,25}(for|against) [a-z -]{0,10}(wcag|accessibility)"
+      ],
+      "activities": [
+        "Auditing against WCAG",
+        "Designing keyboard and focus behaviour",
+        "Testing with screen readers"
+      ],
+      "deliverables": [
+        "accessibility audit",
+        "conformance report",
+        "accessibility guidelines",
+        "VPAT",
+        "accessibility checklist"
+      ],
+      "outcomeExamples": [
+        "Reached WCAG 2.1 AA conformance across the customer portal"
+      ],
+      "cvEvidence": [
+        {
+          "type": "mentioned",
+          "text": "Knowledge of WCAG."
+        },
+        {
+          "type": "activity",
+          "text": "Audited the case management tool against WCAG 2.1 AA and tested with screen readers."
+        },
+        {
+          "type": "deliverable",
+          "text": "Authored the accessibility guidelines for the design system."
+        },
+        {
+          "type": "outcome",
+          "text": "Achieved WCAG 2.1 AA conformance for the public portal."
+        }
+      ],
+      "visual": "a11y"
+    },
+    {
+      "id": "ux.user-research",
+      "name": "User research",
+      "short": "User research",
+      "category": "research",
+      "color": "#8260AB",
+      "definition": "Planning and conducting studies to learn what users do, need and experience, and turning findings into decisions.",
+      "oneLiner": "How the team learns what users actually do and need — and turns it into findings.",
+      "related": [
+        "ux.usability-testing",
+        "ux.service-design",
+        "ux.enterprise-workflows"
+      ],
+      "synonyms": [
+        "user research",
+        "UX research",
+        "design research",
+        "user interviews",
+        "stakeholder interviews",
+        "contextual inquiry",
+        "contextual interviews",
+        "field study",
+        "field studies",
+        "ethnographic",
+        "diary study",
+        "personas",
+        "jobs to be done",
+        "discovery research",
+        "research synthesis",
+        "affinity mapping",
+        "survey"
+      ],
+      "ambiguousTerms": [
+        {
+          "term": "research",
+          "reason": "“Research” alone may mean desk research or market research rather than user research."
+        },
+        {
+          "term": "interviews",
+          "reason": "“Interviews” may refer to recruiting or journalism rather than user research."
+        },
+        {
+          "term": "discovery",
+          "reason": "“Discovery” is used for many kinds of early project work."
+        }
+      ],
+      "phrasePatterns": [
+        "(interview(ed)?|observ(ed|ing)|shadow(ed|ing)) [0-9a-z -]{0,25}(users|customers|agents|clerks|nurses|workers|employees|participants)"
+      ],
+      "activities": [
+        "Interviewing and observing users",
+        "Planning studies and recruiting participants",
+        "Synthesising findings"
+      ],
+      "deliverables": [
+        "research report",
+        "insight report",
+        "personas",
+        "research plan",
+        "discussion guide",
+        "affinity map",
+        "research repository"
+      ],
+      "outcomeExamples": [
+        "Findings shaped the product roadmap for the following year"
+      ],
+      "cvEvidence": [
+        {
+          "type": "mentioned",
+          "text": "Skills: user research, personas."
+        },
+        {
+          "type": "activity",
+          "text": "Conducted contextual interviews with 18 warehouse supervisors."
+        },
+        {
+          "type": "deliverable",
+          "text": "Produced an insight report and three personas used across the programme."
+        },
+        {
+          "type": "outcome",
+          "text": "Research findings led to the removal of two planned features, saving four months of development."
+        }
+      ],
+      "visual": "interview"
+    },
+    {
+      "id": "ux.usability-testing",
+      "name": "Usability testing",
+      "short": "Usability testing",
+      "category": "research",
+      "color": "#8260AB",
+      "definition": "Observing people attempting realistic tasks with a design to find where it fails, and measuring improvement.",
+      "oneLiner": "Watching people try real tasks to find where the design fails — and measuring the change.",
+      "related": [
+        "ux.user-research",
+        "ux.prototyping",
+        "ux.information-architecture"
+      ],
+      "synonyms": [
+        "usability testing",
+        "usability test",
+        "usability study",
+        "usability studies",
+        "user testing",
+        "moderated testing",
+        "unmoderated testing",
+        "remote testing",
+        "think-aloud",
+        "A/B test",
+        "A/B testing",
+        "task success rate",
+        "SUS score",
+        "System Usability Scale"
+      ],
+      "ambiguousTerms": [
+        {
+          "term": "testing",
+          "reason": "“Testing” alone may describe software QA rather than usability testing."
+        },
+        {
+          "term": "tested",
+          "reason": "“Tested” alone may describe software QA rather than usability testing."
+        }
+      ],
+      "phrasePatterns": [
+        "test(ed|ing) [a-z -]{0,25}with [0-9a-z -]{0,15}(users|participants|customers|agents)"
+      ],
+      "activities": [
+        "Planning and moderating test sessions",
+        "Measuring task success",
+        "Prioritising findings"
+      ],
+      "deliverables": [
+        "usability report",
+        "test plan",
+        "findings report",
+        "test script"
+      ],
+      "outcomeExamples": [
+        "Task success increased from 62% to 91%",
+        "SUS score rose from 58 to 79"
+      ],
+      "cvEvidence": [
+        {
+          "type": "mentioned",
+          "text": "Experience with usability testing."
+        },
+        {
+          "type": "activity",
+          "text": "Ran moderated usability testing with 12 participants per round."
+        },
+        {
+          "type": "deliverable",
+          "text": "Wrote usability reports with prioritised findings for each release."
+        },
+        {
+          "type": "outcome",
+          "text": "Task success rose from 62% to 91% between rounds."
+        }
+      ],
+      "visual": "test"
+    },
+    {
+      "id": "ux.visual-design",
+      "name": "Visual design",
+      "short": "Visual design",
+      "category": "visual",
+      "color": "#168E96",
+      "definition": "Communicating through typography, colour, composition and hierarchy so the interface is clear and coherent.",
+      "oneLiner": "Typography, colour and layout that direct attention to what matters.",
+      "related": [
+        "ux.design-systems",
+        "ux.accessibility",
+        "ux.interaction-design"
+      ],
+      "synonyms": [
+        "visual design",
+        "UI design",
+        "typography",
+        "colour palette",
+        "color palette",
+        "iconography",
+        "high-fidelity",
+        "hi-fi",
+        "brand guidelines",
+        "graphic design",
+        "visual hierarchy",
+        "visual language",
+        "illustration",
+        "pixel-perfect"
+      ],
+      "ambiguousTerms": [
+        {
+          "term": "UI",
+          "reason": "“UI” alone does not say whether visual design was done."
+        },
+        {
+          "term": "layout",
+          "reason": "“Layout” may refer to print or page production."
+        },
+        {
+          "term": "style guide",
+          "reason": "A style guide may be an editorial or brand document."
+        }
+      ],
+      "phrasePatterns": [
+        "(refresh(ed)?|restyl(ed|ing)|rebrand(ed|ing)) [a-z -]{0,25}(interface|ui|product|app|look)"
+      ],
+      "activities": [
+        "Designing high-fidelity screens",
+        "Defining type and colour scales",
+        "Applying brand to product interfaces"
+      ],
+      "deliverables": [
+        "high-fidelity mockups",
+        "high-fidelity screens",
+        "style guide",
+        "icon set",
+        "visual specifications",
+        "brand guidelines",
+        "visual language"
+      ],
+      "outcomeExamples": [
+        "Visual refresh shipped across 60 screens in one quarter"
+      ],
+      "cvEvidence": [
+        {
+          "type": "mentioned",
+          "text": "Skilled in visual design and typography."
+        },
+        {
+          "type": "activity",
+          "text": "Defined the type scale and colour palette for the new product family."
+        },
+        {
+          "type": "deliverable",
+          "text": "Delivered high-fidelity mockups and an icon set of 200 icons."
+        },
+        {
+          "type": "outcome",
+          "text": "The visual refresh increased trial-to-paid conversion by 12%."
+        }
+      ],
+      "visual": "visual"
+    },
+    {
+      "id": "ux.service-design",
+      "name": "Service design",
+      "short": "Service design",
+      "category": "service",
+      "color": "#6868B0",
+      "definition": "Designing the whole service across channels, touchpoints and the organisational work behind them.",
+      "oneLiner": "The whole journey across channels — and the work behind the scenes that makes it happen.",
+      "related": [
+        "ux.user-research",
+        "ux.enterprise-workflows"
+      ],
+      "synonyms": [
+        "service design",
+        "service blueprint",
+        "journey map",
+        "journey mapping",
+        "customer journey",
+        "end-to-end service",
+        "omnichannel",
+        "touchpoints",
+        "front-stage",
+        "backstage",
+        "back-stage",
+        "ecosystem map"
+      ],
+      "ambiguousTerms": [
+        {
+          "term": "journey",
+          "reason": "“Journey” alone may describe a single screen flow."
+        },
+        {
+          "term": "customer experience",
+          "reason": "“Customer experience” may describe a support or marketing function."
+        },
+        {
+          "term": "CX",
+          "reason": "“CX” may describe a support or marketing function."
+        }
+      ],
+      "phrasePatterns": [
+        "(across|between) [a-z -]{0,20}(channels|departments|touchpoints)"
+      ],
+      "activities": [
+        "Mapping journeys across channels",
+        "Blueprinting front-stage and back-stage work",
+        "Facilitating cross-department workshops"
+      ],
+      "deliverables": [
+        "service blueprint",
+        "journey map",
+        "ecosystem map",
+        "stakeholder map"
+      ],
+      "outcomeExamples": [
+        "Call volume to the contact centre fell by 20%"
+      ],
+      "cvEvidence": [
+        {
+          "type": "mentioned",
+          "text": "Interested in service design."
+        },
+        {
+          "type": "activity",
+          "text": "Facilitated journey mapping workshops with branch, call centre and back-office staff."
+        },
+        {
+          "type": "deliverable",
+          "text": "Created a service blueprint for the mortgage application service."
+        },
+        {
+          "type": "outcome",
+          "text": "Inbound calls about application status fell by 20% after launch."
+        }
+      ],
+      "visual": "service"
+    },
+    {
+      "id": "ux.prototyping",
+      "name": "Prototyping",
+      "short": "Prototyping",
+      "category": "interaction",
+      "color": "#34688F",
+      "definition": "Making ideas tangible — from wireframes to interactive prototypes — so they can be reviewed and tested.",
+      "oneLiner": "Turning an idea into something people can click through, review and test.",
+      "related": [
+        "ux.interaction-design",
+        "ux.usability-testing",
+        "ux.frontend-collaboration"
+      ],
+      "synonyms": [
+        "prototyping",
+        "clickable prototype",
+        "interactive prototype",
+        "wireframe",
+        "wireframing",
+        "low-fidelity",
+        "lo-fi",
+        "ProtoPie",
+        "Axure",
+        "Figma prototype",
+        "paper prototype"
+      ],
+      "ambiguousTerms": [
+        {
+          "term": "prototype",
+          "reason": "“Prototype” may describe an engineering proof of concept."
+        },
+        {
+          "term": "mockups",
+          "reason": "“Mockups” may be static visual comps rather than prototypes."
+        }
+      ],
+      "phrasePatterns": [
+        "(built|created|made) [a-z -]{0,20}prototypes?"
+      ],
+      "activities": [
+        "Wireframing structure",
+        "Building interactive prototypes",
+        "Running design reviews"
+      ],
+      "deliverables": [
+        "clickable prototype",
+        "interactive prototype",
+        "wireframes",
+        "prototype"
+      ],
+      "outcomeExamples": [
+        "Prototype secured funding for the second phase"
+      ],
+      "cvEvidence": [
+        {
+          "type": "mentioned",
+          "text": "Tools: Figma, Axure, prototyping."
+        },
+        {
+          "type": "activity",
+          "text": "Built interactive prototypes to test new approval flows with finance staff."
+        },
+        {
+          "type": "deliverable",
+          "text": "Delivered wireframes and a clickable prototype for the onboarding portal."
+        },
+        {
+          "type": "outcome",
+          "text": "The prototype was used to secure budget approval for phase two."
+        }
+      ],
+      "visual": "proto"
+    },
+    {
+      "id": "ux.frontend-collaboration",
+      "name": "Front-end collaboration",
+      "short": "Front-end collab.",
+      "category": "engineering",
+      "color": "#C16B3C",
+      "definition": "Working with engineers from specification to release: hand-off, implementation details, design QA and shared code.",
+      "oneLiner": "Working with engineers from specification to release so the design ships as intended.",
+      "related": [
+        "ux.design-systems",
+        "ux.prototyping",
+        "ux.accessibility"
+      ],
+      "synonyms": [
+        "front-end",
+        "frontend",
+        "developer handoff",
+        "design handoff",
+        "design QA",
+        "HTML",
+        "CSS",
+        "React",
+        "JavaScript",
+        "Zeplin",
+        "design specifications",
+        "engineering team"
+      ],
+      "ambiguousTerms": [
+        {
+          "term": "development",
+          "reason": "“Development” may mean business or personal development."
+        },
+        {
+          "term": "engineers",
+          "reason": "Mentioning engineers does not describe collaboration by itself."
+        },
+        {
+          "term": "handoff",
+          "reason": "“Handoff” may describe a hand-off between business teams rather than design-to-engineering hand-off."
+        },
+        {
+          "term": "hand-off",
+          "reason": "“Hand-off” may describe a hand-off between business teams rather than design-to-engineering hand-off."
+        },
+        {
+          "term": "developers",
+          "reason": "Mentioning developers does not describe collaboration by itself."
+        }
+      ],
+      "phrasePatterns": [
+        "(work(ed|ing)?|collaborat(ed|ing)|partner(ed|ing)) (closely )?with [a-z -]{0,20}(developers|engineers|engineering|front-end|frontend)",
+        "pair(ed|ing) with [a-z -]{0,15}(developers|engineers)"
+      ],
+      "activities": [
+        "Writing specifications and handing off",
+        "Pairing with engineers",
+        "Running design QA before release"
+      ],
+      "deliverables": [
+        "design specifications",
+        "handoff documentation",
+        "coded prototype",
+        "design QA report",
+        "redlines"
+      ],
+      "outcomeExamples": [
+        "Design QA issues found after release fell by half"
+      ],
+      "cvEvidence": [
+        {
+          "type": "mentioned",
+          "text": "Basic HTML and CSS."
+        },
+        {
+          "type": "activity",
+          "text": "Worked closely with front-end engineers in two-week sprints, running design QA before each release."
+        },
+        {
+          "type": "deliverable",
+          "text": "Prepared design specifications and handoff documentation in Figma and Storybook."
+        },
+        {
+          "type": "outcome",
+          "text": "Visual defects reported after release fell by 50%."
+        }
+      ],
+      "visual": "code"
+    }
+  ]
+}

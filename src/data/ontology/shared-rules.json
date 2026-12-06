@@ -1,0 +1,394 @@
+{
+  "version": "1.0.0",
+  "actionVerbs": [
+    "designed",
+    "redesigned",
+    "led",
+    "ran",
+    "conducted",
+    "facilitated",
+    "mapped",
+    "planned",
+    "moderated",
+    "built",
+    "created",
+    "defined",
+    "developed",
+    "established",
+    "introduced",
+    "audited",
+    "tested",
+    "interviewed",
+    "observed",
+    "shadowed",
+    "synthesised",
+    "synthesized",
+    "structured",
+    "restructured",
+    "organised",
+    "organized",
+    "prototyped",
+    "wireframed",
+    "specified",
+    "documented",
+    "contributed",
+    "extended",
+    "maintained",
+    "governed",
+    "partnered",
+    "collaborated",
+    "worked",
+    "paired",
+    "coached",
+    "mentored",
+    "drove",
+    "owned",
+    "delivered",
+    "produced",
+    "authored",
+    "wrote",
+    "launched",
+    "shipped",
+    "simplified",
+    "analysed",
+    "analyzed",
+    "evaluated",
+    "validated",
+    "applied",
+    "ran",
+    "refined",
+    "iterated",
+    "created",
+    "illustrated",
+    "crafted",
+    "sketched",
+    "explored",
+    "reviewed",
+    "supported",
+    "managed",
+    "coordinated",
+    "implemented",
+    "translated",
+    "championed",
+    "set up",
+    "rolled out",
+    "migrated",
+    "consolidated",
+    "standardised",
+    "standardized"
+  ],
+  "deliverableVerbs": [
+    "produced",
+    "delivered",
+    "created",
+    "built",
+    "authored",
+    "wrote",
+    "published",
+    "shipped",
+    "launched",
+    "prepared",
+    "developed",
+    "designed",
+    "documented",
+    "released",
+    "made",
+    "drafted",
+    "defined"
+  ],
+  "outcomePatterns": [
+    "\\b(reduc|increas|improv|cut|decreas|sav|rais|lift|grew|grow|boost|shorten|halv|doubl|tripl|lower|drop|fell|rose|accelerat)\\w*\\b[^.;]{0,80}(\\d+(?:[.,]\\d+)?\\s?(%|percent|per cent|x|times|minutes?|hours?|days?|weeks?|months?|steps?|clicks?|points?|teams?|products?)|\\bby half\\b|\\bin half\\b)",
+    "\\b(from|to)\\s\\d+(?:[.,]\\d+)?\\s?%?\\s(to|from)\\s\\d+",
+    "\\b(adopted|used) by \\d+",
+    "\\b(resulting in|which resulted in|leading to|which led to|led to a)\\b",
+    "\\b(achieved|reached|attained) [^.;]{0,30}(conformance|compliance|certification|AA|AAA)\\b",
+    "\\b(nps|sus|csat|task success|conversion|completion rate|error rate|satisfaction)\\b[^.;]{0,40}\\d"
+  ],
+  "responsibilityPatterns": [
+    "^responsible for\\b",
+    "^accountable for\\b",
+    "^in charge of\\b",
+    "^ownership of\\b",
+    "^owned\\b",
+    "^oversaw\\b",
+    "^overseeing\\b",
+    "^responsibilities\\b",
+    "^my role\\b",
+    "^tasks? included\\b"
+  ],
+  "roleFunctions": [
+    {
+      "id": "design",
+      "label": "Design",
+      "terms": [
+        "designer",
+        "design lead",
+        "head of design",
+        "design manager",
+        "ux",
+        "ui",
+        "interaction",
+        "visual",
+        "graphic",
+        "creative",
+        "art director",
+        "illustrator",
+        "design director",
+        "design"
+      ]
+    },
+    {
+      "id": "research",
+      "label": "Research",
+      "terms": [
+        "researcher",
+        "research lead",
+        "research ops",
+        "insights"
+      ]
+    },
+    {
+      "id": "engineering",
+      "label": "Engineering",
+      "terms": [
+        "developer",
+        "engineer",
+        "programmer",
+        "architect",
+        "devops",
+        "qa",
+        "tester",
+        "software"
+      ]
+    },
+    {
+      "id": "product",
+      "label": "Product",
+      "terms": [
+        "product manager",
+        "product owner",
+        "program manager",
+        "project manager",
+        "scrum master",
+        "business analyst",
+        "analyst"
+      ]
+    },
+    {
+      "id": "marketing",
+      "label": "Marketing",
+      "terms": [
+        "marketing",
+        "brand",
+        "content",
+        "copywriter",
+        "communications",
+        "social media",
+        "seo"
+      ]
+    },
+    {
+      "id": "service",
+      "label": "Service",
+      "terms": [
+        "customer service",
+        "support agent",
+        "call centre",
+        "call center",
+        "administrator",
+        "assistant",
+        "clerk",
+        "nurse",
+        "teacher",
+        "cashier",
+        "receptionist"
+      ]
+    }
+  ],
+  "domains": [
+    {
+      "id": "banking",
+      "label": "Banking and finance",
+      "terms": [
+        "bank",
+        "banking",
+        "fintech",
+        "payments",
+        "mortgage",
+        "lending",
+        "financial services",
+        "trading",
+        "wealth"
+      ]
+    },
+    {
+      "id": "insurance",
+      "label": "Insurance",
+      "terms": [
+        "insurance",
+        "insurer",
+        "claims",
+        "underwriting",
+        "policyholder"
+      ]
+    },
+    {
+      "id": "health",
+      "label": "Health",
+      "terms": [
+        "health",
+        "hospital",
+        "clinical",
+        "patient",
+        "medical",
+        "healthcare",
+        "pharma"
+      ]
+    },
+    {
+      "id": "public",
+      "label": "Public sector",
+      "terms": [
+        "public sector",
+        "government",
+        "municipal",
+        "council",
+        "ministry",
+        "tax authority",
+        "citizen",
+        "public agency",
+        "government agency"
+      ]
+    },
+    {
+      "id": "logistics",
+      "label": "Logistics",
+      "terms": [
+        "logistics",
+        "warehouse",
+        "shipping",
+        "freight",
+        "supply chain",
+        "fleet",
+        "transport"
+      ]
+    },
+    {
+      "id": "saas",
+      "label": "B2B software",
+      "terms": [
+        "saas",
+        "b2b",
+        "enterprise software",
+        "erp",
+        "crm",
+        "hr software",
+        "platform for businesses"
+      ]
+    },
+    {
+      "id": "retail",
+      "label": "Retail and e-commerce",
+      "terms": [
+        "e-commerce",
+        "ecommerce",
+        "retail",
+        "online shop",
+        "webshop",
+        "marketplace",
+        "checkout"
+      ]
+    },
+    {
+      "id": "telecom",
+      "label": "Telecom",
+      "terms": [
+        "telecom",
+        "telecommunications",
+        "mobile operator",
+        "broadband"
+      ]
+    },
+    {
+      "id": "energy",
+      "label": "Energy",
+      "terms": [
+        "energy",
+        "utility",
+        "utilities",
+        "grid",
+        "electricity"
+      ]
+    },
+    {
+      "id": "media",
+      "label": "Media and consumer apps",
+      "terms": [
+        "streaming",
+        "consumer app",
+        "mobile game",
+        "gaming",
+        "social app",
+        "lifestyle app",
+        "fitness app",
+        "travel app",
+        "dating",
+        "media company"
+      ]
+    },
+    {
+      "id": "agency",
+      "label": "Agency",
+      "terms": [
+        "agency",
+        "studio",
+        "consultancy",
+        "consulting"
+      ]
+    },
+    {
+      "id": "education",
+      "label": "Education",
+      "terms": [
+        "university",
+        "school",
+        "education",
+        "edtech",
+        "learning platform"
+      ]
+    }
+  ],
+  "enterpriseMarkers": [
+    "enterprise",
+    "b2b",
+    "internal tool",
+    "back-office",
+    "back office",
+    "erp",
+    "crm",
+    "case management",
+    "case worker",
+    "caseworker",
+    "operations staff",
+    "professional users",
+    "expert users",
+    "agents",
+    "clerks",
+    "saas"
+  ],
+  "consumerMarkers": [
+    "consumer",
+    "b2c",
+    "app store",
+    "mobile app",
+    "e-commerce",
+    "ecommerce",
+    "checkout",
+    "marketing website",
+    "landing page",
+    "campaign",
+    "shoppers",
+    "subscribers",
+    "players"
+  ]
+}
